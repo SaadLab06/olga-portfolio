@@ -3,6 +3,7 @@
   --blush:#F6DED9;
   --coral:#EF6461;
   --coral-deep:#D94E4B;
+  --coral-ink:#B83C36;
   --plum:#2A1A1E;
   --gold:#C8A24A;
 
@@ -37,7 +38,7 @@ body::after{content:"";position:fixed;inset:0;z-index:120;pointer-events:none;op
 .btn-ghost:hover{border-color:var(--plum);transform:translateY(-2px)}
 .btn-lg{font-size:1.08rem;padding:1.05em 1.9em}
 
-.eyebrow{font-size:.78rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--coral);display:inline-flex;align-items:center;gap:.6em;margin-bottom:1.1rem}
+.eyebrow{font-size:.78rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--coral-ink);display:inline-flex;align-items:center;gap:.6em;margin-bottom:1.1rem}
 .eyebrow .spark{width:13px;height:13px;color:var(--gold)}
 .spark{display:inline-block;vertical-align:middle}
 @keyframes floaty{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-9px) rotate(8deg)}}
