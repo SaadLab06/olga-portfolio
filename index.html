@@ -33,10 +33,19 @@
 <meta name="twitter:description" content="Olga Kuczak — twórczyni UGC. Tworzę autentyczne treści wideo, które marki kochają, a klienci kupują. Zobacz moje portfolio i nawiąż współpracę.">
 <meta name="twitter:image" content="https://olgakuczak.pl/_assets/media/90693fd04cf09bd21d2a2d64c98460f8.jpg">
 
+<!-- Preload hero LCP image -->
+<link rel="preload" as="image" href="./_assets/media/8e414010f1aee1ba26b0ebc65c9cce95.jpg" fetchpriority="high">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500;1,9..144,600&display=swap" rel="stylesheet">
-<link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<!-- Fonts loaded async so they don't block first paint (text shows in fallback, then swaps) -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500;1,9..144,600&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" media="print" onload="this.media='all'">
+<noscript>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500;1,9..144,600&display=swap">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap">
+</noscript>
 
 <script type="application/ld+json">
 {
