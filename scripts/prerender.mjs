@@ -17,6 +17,6 @@ if (!html.includes('<div id="root"></div>')) {
   console.error('prerender: <div id="root"></div> not found in dist/index.html')
   process.exit(1)
 }
-html = html.replace('<div id="root"></div>', `<div id="root">${page}</div>`)
+html = html.replace('<div id="root"></div>', `<div id="root"><div>${page}</div></div>`)
 writeFileSync(indexPath, html)
 console.log(`prerender: injected ${page.length} chars of content into #root`)
