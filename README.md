@@ -31,6 +31,21 @@ Then enable public access on the bucket (Cloudflare dashboard → R2 → `olga-m
 - locally: copy `.env.example` → `.env`, set `VITE_MEDIA_BASE=...`
 - on Cloudflare Pages: Settings → Environment variables → add `VITE_MEDIA_BASE`
 
+## Deploy to a static host via SFTP (e.g. nazwa.pl)
+
+`npm run build` (run locally) produces `dist/` with everything needed to serve:
+`index.html`, hashed `assets/`, and the media in `_assets/` (copied from
+`public/_assets`). Paths are relative, so it works at a domain root or a subfolder.
+
+1. `npm run build`
+2. In your SFTP client (FileZilla), upload **the contents of `dist/`** into this
+   site's folder on the server, e.g. `/olgakuczak/`. Use an empty folder — if a
+   WordPress `index.php` is present it takes priority over `index.html`; remove it
+   or add `.htaccess` with `DirectoryIndex index.html`.
+
+To serve media from a CDN instead of the web host, set `VITE_MEDIA_BASE` before
+building (see `.env.example`); then `dist/_assets` isn't needed on the host.
+
 ## Deploy to Cloudflare Pages
 
 **Git integration (recommended):** push this repo to GitHub/GitLab, then in the
