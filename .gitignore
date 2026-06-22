@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.wrangler/
+.env
+.env.local
+
+# Media is hosted on Cloudflare R2, not committed. Files in public/_assets are a
+# local dev fallback only.
+public/_assets/
+
+# OS / editor noise
+Thumbs.db
+.DS_Store
+.omc/
