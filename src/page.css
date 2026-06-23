@@ -22,6 +22,7 @@
 html{scroll-behavior:smooth}
 body{font-family:var(--body);background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img,video{display:block;max-width:100%}
+img{height:auto}
 a{color:inherit;text-decoration:none}
 h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.04;letter-spacing:-.015em}
 .it{font-style:italic;color:var(--coral)}
@@ -125,7 +126,7 @@ header.nav.solid{background:rgba(251,245,239,.85);backdrop-filter:blur(14px);bor
 /* ---------- stills masonry ---------- */
 .masonry{columns:3;column-gap:20px}
 .masonry .tile{break-inside:avoid;margin-bottom:20px;border-radius:var(--r-surface);overflow:hidden;position:relative;box-shadow:0 20px 40px -28px rgba(42,26,30,.4)}
-.masonry .tile img{width:100%;transition:transform .6s}
+.masonry .tile img{width:100%;height:auto;display:block;transition:transform .6s}
 .masonry .tile:hover img{transform:scale(1.05)}
 .masonry .tile:nth-child(3n+1){border-radius:999px 999px var(--r-surface) var(--r-surface)}
 
