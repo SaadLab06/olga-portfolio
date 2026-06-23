@@ -14,6 +14,20 @@ export default function Page() {
     const observers = []
     const teardown = []
 
+    // hero video: deferred play — loads after first paint so its bytes don't block LCP
+    const hero = root.querySelector('video[data-hero]')
+    if (hero) {
+      const playHero = () => hero.play().catch(() => {})
+      if (document.readyState === 'complete') {
+        const t = setTimeout(playHero, 300)
+        teardown.push(() => clearTimeout(t))
+      } else {
+        const onLoad = () => setTimeout(playHero, 300)
+        window.addEventListener('load', onLoad, { once: true })
+        teardown.push(() => window.removeEventListener('load', onLoad))
+      }
+    }
+
     // nav transparent -> solid
     const nav = root.querySelector('header.nav')
     const sentinel = root.querySelector('#top-sentinel')
